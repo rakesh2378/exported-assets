@@ -1,0 +1,527 @@
+[
+  {
+    "amount": 351.06,
+    "category": "Bills",
+    "date": "2025-07-01",
+    "description": "Utilities",
+    "timestamp": "2025-06-30T16:58:57.159211"
+  },
+  {
+    "amount": 22.1,
+    "category": "Food",
+    "date": "2025-07-02",
+    "description": "Breakfast",
+    "timestamp": "2025-07-01T10:26:57.159211"
+  },
+  {
+    "amount": 256.9,
+    "category": "Education",
+    "date": "2025-07-03",
+    "description": "Educational materials",
+    "timestamp": "2025-07-02T12:38:57.159211"
+  },
+  {
+    "amount": 26.89,
+    "category": "Healthcare",
+    "date": "2025-07-04",
+    "description": "Pharmacy",
+    "timestamp": "2025-07-03T12:13:57.159211"
+  },
+  {
+    "amount": 23.55,
+    "category": "Transport",
+    "date": "2025-07-04",
+    "description": "Metro card",
+    "timestamp": "2025-07-03T14:28:57.159211"
+  },
+  {
+    "amount": 50.2,
+    "category": "Entertainment",
+    "date": "2025-07-05",
+    "description": "Movie tickets",
+    "timestamp": "2025-07-04T16:14:57.159211"
+  },
+  {
+    "amount": 72.94,
+    "category": "Shopping",
+    "date": "2025-07-06",
+    "description": "Electronics",
+    "timestamp": "2025-07-05T09:27:57.159211"
+  },
+  {
+    "amount": 49.04,
+    "category": "Food",
+    "date": "2025-07-06",
+    "description": "Snacks",
+    "timestamp": "2025-07-05T09:30:57.159211"
+  },
+  {
+    "amount": 232.8,
+    "category": "Shopping",
+    "date": "2025-07-07",
+    "description": "Electronics",
+    "timestamp": "2025-07-06T06:15:57.159211"
+  },
+  {
+    "amount": 25.21,
+    "category": "Healthcare",
+    "date": "2025-07-08",
+    "description": "Pharmacy",
+    "timestamp": "2025-07-07T18:51:57.159211"
+  },
+  {
+    "amount": 55.32,
+    "category": "Food",
+    "date": "2025-07-08",
+    "description": "Fast food",
+    "timestamp": "2025-07-07T15:54:57.159211"
+  },
+  {
+    "amount": 350.39,
+    "category": "Bills",
+    "date": "2025-07-09",
+    "description": "Credit card payment",
+    "timestamp": "2025-07-08T14:36:57.159211"
+  },
+  {
+    "amount": 220.68,
+    "category": "Education",
+    "date": "2025-07-11",
+    "description": "Books",
+    "timestamp": "2025-07-10T19:55:57.159211"
+  },
+  {
+    "amount": 257.98,
+    "category": "Shopping",
+    "date": "2025-07-12",
+    "description": "Online purchase",
+    "timestamp": "2025-07-11T10:40:57.159211"
+  },
+  {
+    "amount": 168.17,
+    "category": "Shopping",
+    "date": "2025-07-13",
+    "description": "Accessories",
+    "timestamp": "2025-07-12T14:15:57.159211"
+  },
+  {
+    "amount": 71.59,
+    "category": "Food",
+    "date": "2025-07-15",
+    "description": "Coffee shop",
+    "timestamp": "2025-07-14T12:56:57.159211"
+  },
+  {
+    "amount": 5.27,
+    "category": "Transport",
+    "date": "2025-07-15",
+    "description": "Bus fare",
+    "timestamp": "2025-07-14T11:36:57.159211"
+  },
+  {
+    "amount": 176.86,
+    "category": "Shopping",
+    "date": "2025-07-16",
+    "description": "Home items",
+    "timestamp": "2025-07-15T07:37:57.159211"
+  },
+  {
+    "amount": 88.05,
+    "category": "Education",
+    "date": "2025-07-17",
+    "description": "Certification",
+    "timestamp": "2025-07-16T12:16:57.159211"
+  },
+  {
+    "amount": 252.57,
+    "category": "Shopping",
+    "date": "2025-07-18",
+    "description": "Gifts",
+    "timestamp": "2025-07-17T13:51:57.159211"
+  },
+  {
+    "amount": 247.15,
+    "category": "Shopping",
+    "date": "2025-07-19",
+    "description": "Shoes",
+    "timestamp": "2025-07-18T15:52:57.159211"
+  },
+  {
+    "amount": 82.53,
+    "category": "Food",
+    "date": "2025-07-19",
+    "description": "Breakfast",
+    "timestamp": "2025-07-18T09:08:57.159211"
+  },
+  {
+    "amount": 141.2,
+    "category": "Shopping",
+    "date": "2025-07-19",
+    "description": "Gifts",
+    "timestamp": "2025-07-18T19:28:57.159211"
+  },
+  {
+    "amount": 122.42,
+    "category": "Shopping",
+    "date": "2025-07-21",
+    "description": "Home items",
+    "timestamp": "2025-07-20T06:03:57.159211"
+  },
+  {
+    "amount": 363.32,
+    "category": "Education",
+    "date": "2025-07-21",
+    "description": "Workshop",
+    "timestamp": "2025-07-20T07:32:57.159211"
+  },
+  {
+    "amount": 37.96,
+    "category": "Entertainment",
+    "date": "2025-07-21",
+    "description": "Streaming service",
+    "timestamp": "2025-07-20T08:46:57.159211"
+  },
+  {
+    "amount": 72.31,
+    "category": "Entertainment",
+    "date": "2025-07-21",
+    "description": "Streaming service",
+    "timestamp": "2025-07-20T18:41:57.159211"
+  },
+  {
+    "amount": 248.45,
+    "category": "Education",
+    "date": "2025-07-21",
+    "description": "Training",
+    "timestamp": "2025-07-20T17:58:57.159211"
+  },
+  {
+    "amount": 55.73,
+    "category": "Entertainment",
+    "date": "2025-07-21",
+    "description": "Music",
+    "timestamp": "2025-07-20T06:55:57.159211"
+  },
+  {
+    "amount": 185.45,
+    "category": "Education",
+    "date": "2025-07-22",
+    "description": "Course fee",
+    "timestamp": "2025-07-21T16:41:57.159211"
+  },
+  {
+    "amount": 213.8,
+    "category": "Shopping",
+    "date": "2025-07-22",
+    "description": "Shoes",
+    "timestamp": "2025-07-21T08:44:57.159211"
+  },
+  {
+    "amount": 141.91,
+    "category": "Entertainment",
+    "date": "2025-07-22",
+    "description": "Concert",
+    "timestamp": "2025-07-21T14:02:57.159211"
+  },
+  {
+    "amount": 65.0,
+    "category": "Transport",
+    "date": "2025-07-25",
+    "description": "Gas for car",
+    "timestamp": "2025-07-24T10:04:57.159211"
+  },
+  {
+    "amount": 65.53,
+    "category": "Transport",
+    "date": "2025-07-26",
+    "description": "Car maintenance",
+    "timestamp": "2025-07-25T20:06:57.159211"
+  },
+  {
+    "amount": 57.82,
+    "category": "Healthcare",
+    "date": "2025-07-26",
+    "description": "Gym membership",
+    "timestamp": "2025-07-25T18:35:57.159211"
+  },
+  {
+    "amount": 41.69,
+    "category": "Transport",
+    "date": "2025-07-27",
+    "description": "Uber ride",
+    "timestamp": "2025-07-26T17:05:57.159211"
+  },
+  {
+    "amount": 310.67,
+    "category": "Education",
+    "date": "2025-07-29",
+    "description": "Online class",
+    "timestamp": "2025-07-28T11:15:57.159211"
+  },
+  {
+    "amount": 298.92,
+    "category": "Shopping",
+    "date": "2025-07-30",
+    "description": "Gifts",
+    "timestamp": "2025-07-29T11:34:57.159211"
+  },
+  {
+    "amount": 248.74,
+    "category": "Shopping",
+    "date": "2025-07-30",
+    "description": "Shoes",
+    "timestamp": "2025-07-29T18:20:57.159211"
+  },
+  {
+    "amount": 262.21,
+    "category": "Bills",
+    "date": "2025-07-31",
+    "description": "Utilities",
+    "timestamp": "2025-07-30T17:34:57.159211"
+  },
+  {
+    "amount": 6.95,
+    "category": "Transport",
+    "date": "2025-08-02",
+    "description": "Metro card",
+    "timestamp": "2025-08-01T14:21:57.159211"
+  },
+  {
+    "amount": 156.32,
+    "category": "Shopping",
+    "date": "2025-08-03",
+    "description": "Shoes",
+    "timestamp": "2025-08-02T20:07:57.159211"
+  },
+  {
+    "amount": 255.18,
+    "category": "Bills",
+    "date": "2025-08-03",
+    "description": "Credit card payment",
+    "timestamp": "2025-08-02T07:47:57.159211"
+  },
+  {
+    "amount": 24.88,
+    "category": "Food",
+    "date": "2025-08-04",
+    "description": "Food delivery",
+    "timestamp": "2025-08-03T16:17:57.159211"
+  },
+  {
+    "amount": 141.02,
+    "category": "Entertainment",
+    "date": "2025-08-04",
+    "description": "Sports event",
+    "timestamp": "2025-08-03T19:15:57.159211"
+  },
+  {
+    "amount": 198.75,
+    "category": "Healthcare",
+    "date": "2025-08-05",
+    "description": "Doctor visit",
+    "timestamp": "2025-08-04T09:17:57.159211"
+  },
+  {
+    "amount": 103.2,
+    "category": "Shopping",
+    "date": "2025-08-07",
+    "description": "Gadgets",
+    "timestamp": "2025-08-06T19:16:57.159211"
+  },
+  {
+    "amount": 117.18,
+    "category": "Entertainment",
+    "date": "2025-08-07",
+    "description": "Theater show",
+    "timestamp": "2025-08-06T06:05:57.159211"
+  },
+  {
+    "amount": 39.51,
+    "category": "Food",
+    "date": "2025-08-08",
+    "description": "Restaurant dinner",
+    "timestamp": "2025-08-07T07:20:57.159211"
+  },
+  {
+    "amount": 11.11,
+    "category": "Transport",
+    "date": "2025-08-09",
+    "description": "Bus fare",
+    "timestamp": "2025-08-08T07:44:57.159211"
+  },
+  {
+    "amount": 94.95,
+    "category": "Shopping",
+    "date": "2025-08-09",
+    "description": "Accessories",
+    "timestamp": "2025-08-08T14:11:57.159211"
+  },
+  {
+    "amount": 23.42,
+    "category": "Food",
+    "date": "2025-08-09",
+    "description": "Restaurant dinner",
+    "timestamp": "2025-08-08T17:24:57.159211"
+  },
+  {
+    "amount": 16.26,
+    "category": "Shopping",
+    "date": "2025-08-10",
+    "description": "Accessories",
+    "timestamp": "2025-08-09T11:08:57.159211"
+  },
+  {
+    "amount": 307.94,
+    "category": "Education",
+    "date": "2025-08-10",
+    "description": "Course fee",
+    "timestamp": "2025-08-09T17:30:57.159211"
+  },
+  {
+    "amount": 238.65,
+    "category": "Education",
+    "date": "2025-08-14",
+    "description": "Certification",
+    "timestamp": "2025-08-13T18:38:57.159211"
+  },
+  {
+    "amount": 247.52,
+    "category": "Education",
+    "date": "2025-08-14",
+    "description": "Educational materials",
+    "timestamp": "2025-08-13T07:56:57.159211"
+  },
+  {
+    "amount": 192.02,
+    "category": "Bills",
+    "date": "2025-08-15",
+    "description": "Phone bill",
+    "timestamp": "2025-08-14T07:53:57.159211"
+  },
+  {
+    "amount": 156.2,
+    "category": "Bills",
+    "date": "2025-08-16",
+    "description": "Water bill",
+    "timestamp": "2025-08-15T08:31:57.159211"
+  },
+  {
+    "amount": 84.51,
+    "category": "Food",
+    "date": "2025-08-16",
+    "description": "Restaurant dinner",
+    "timestamp": "2025-08-15T06:53:57.159211"
+  },
+  {
+    "amount": 93.03,
+    "category": "Healthcare",
+    "date": "2025-08-17",
+    "description": "Doctor visit",
+    "timestamp": "2025-08-16T16:13:57.159211"
+  },
+  {
+    "amount": 26.84,
+    "category": "Food",
+    "date": "2025-08-17",
+    "description": "Restaurant dinner",
+    "timestamp": "2025-08-16T12:01:57.159211"
+  },
+  {
+    "amount": 346.68,
+    "category": "Education",
+    "date": "2025-08-17",
+    "description": "Books",
+    "timestamp": "2025-08-16T11:00:57.159211"
+  },
+  {
+    "amount": 27.75,
+    "category": "Food",
+    "date": "2025-08-18",
+    "description": "Breakfast",
+    "timestamp": "2025-08-17T10:48:57.159211"
+  },
+  {
+    "amount": 340.66,
+    "category": "Education",
+    "date": "2025-08-19",
+    "description": "Books",
+    "timestamp": "2025-08-18T15:51:57.159211"
+  },
+  {
+    "amount": 211.11,
+    "category": "Bills",
+    "date": "2025-08-19",
+    "description": "Utilities",
+    "timestamp": "2025-08-18T11:27:57.159211"
+  },
+  {
+    "amount": 380.99,
+    "category": "Bills",
+    "date": "2025-08-19",
+    "description": "Insurance premium",
+    "timestamp": "2025-08-18T14:29:57.159211"
+  },
+  {
+    "amount": 100.14,
+    "category": "Education",
+    "date": "2025-08-22",
+    "description": "Certification",
+    "timestamp": "2025-08-21T06:09:57.159211"
+  },
+  {
+    "amount": 361.06,
+    "category": "Education",
+    "date": "2025-08-22",
+    "description": "Certification",
+    "timestamp": "2025-08-21T17:58:57.159211"
+  },
+  {
+    "amount": 115.3,
+    "category": "Bills",
+    "date": "2025-08-22",
+    "description": "Internet bill",
+    "timestamp": "2025-08-21T16:16:57.159211"
+  },
+  {
+    "amount": 100.71,
+    "category": "Food",
+    "date": "2025-08-23",
+    "description": "Coffee shop",
+    "timestamp": "2025-08-22T08:18:57.159211"
+  },
+  {
+    "amount": 115.06,
+    "category": "Healthcare",
+    "date": "2025-08-26",
+    "description": "Dental checkup",
+    "timestamp": "2025-08-25T17:02:57.159211"
+  },
+  {
+    "amount": 65.18,
+    "category": "Entertainment",
+    "date": "2025-08-27",
+    "description": "Streaming service",
+    "timestamp": "2025-08-26T07:32:57.159211"
+  },
+  {
+    "amount": 90.94,
+    "category": "Bills",
+    "date": "2025-08-27",
+    "description": "Utilities",
+    "timestamp": "2025-08-26T16:03:57.159211"
+  },
+  {
+    "amount": 44.11,
+    "category": "Transport",
+    "date": "2025-08-28",
+    "description": "Taxi",
+    "timestamp": "2025-08-27T10:48:57.159211"
+  },
+  {
+    "amount": 163.2,
+    "category": "Shopping",
+    "date": "2025-08-28",
+    "description": "Shoes",
+    "timestamp": "2025-08-27T20:17:57.159211"
+  }
+]

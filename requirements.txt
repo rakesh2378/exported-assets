@@ -1,0 +1,29 @@
+# Personal Expense Tracker - Python Dependencies
+# Author: Laxminarayana
+# Date: August 29, 2025
+
+# Optional dependencies for enhanced functionality
+# The core application works without these packages
+
+# Data visualization (optional - for chart generation)
+matplotlib>=3.5.0
+
+# Development and testing tools (optional)
+pytest>=7.0.0          # For unit testing
+black>=22.0.0           # For code formatting  
+flake8>=5.0.0          # For code linting
+
+# Standard library modules used (no installation required):
+# - json (JSON file handling and data persistence)
+# - os (file system operations and path handling)
+# - csv (CSV export functionality)  
+# - datetime (date/time handling and validation)
+# - collections (Counter and defaultdict for data analysis)
+# - random (for sample data generation)
+
+# Installation Instructions:
+# 1. Install all dependencies: pip install -r requirements.txt
+# 2. Install only visualization: pip install matplotlib
+# 3. Core app needs no external packages: python expense_tracker.py
+
+# Python Version Requirement: 3.7+
