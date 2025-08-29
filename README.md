@@ -1,8 +1,8 @@
-# 🏦 Personal Expense Tracker
+#  Personal Expense Tracker
 
 A comprehensive Python-based console application for tracking and analyzing personal expenses. Built with robust data validation, persistence, and visualization capabilities.
 
-## 📋 Project Overview
+##  Project Overview
 
 **Project Name:** Personal Expense Tracker  
 **Author:** Laxminarayana  
@@ -13,7 +13,7 @@ This application enables users to log daily expenses, categorize them, and track
 
 ## ✨ Features
 
-### 🎯 Core Features (PRD Requirements)
+###  Core Features (PRD Requirements)
 - ✅ **Add Expenses**: Record expenses with amount, category, and date validation
 - ✅ **Category Summaries**: View spending breakdown by expense categories  
 - ✅ **Overall Statistics**: Comprehensive spending analysis and insights
@@ -21,7 +21,7 @@ This application enables users to log daily expenses, categorize them, and track
 - ✅ **Data Persistence**: Automatic JSON file storage with backup functionality
 - ✅ **Menu Interface**: Intuitive numbered menu system with error handling
 
-### 🚀 Bonus Features  
+###  Bonus Features  
 - ✅ **Delete Expenses**: Remove incorrect or unwanted expense entries
 - ✅ **CSV Export**: Export data for external analysis and record keeping
 - ✅ **Data Visualization**: Generate pie charts with matplotlib integration
@@ -29,7 +29,7 @@ This application enables users to log daily expenses, categorize them, and track
 - ✅ **Error Recovery**: Backup system and graceful error handling
 - ✅ **Rich Output**: Colorful console output with emojis and formatting
 
-## 🛠️ Installation
+##  Installation
 
 ### Prerequisites
 - Python 3.7 or higher
@@ -72,16 +72,16 @@ cp sample_expenses.json expenses.json
 python expense_tracker.py
 ```
 
-## 📖 Usage Guide
+##  Usage Guide
 
-### 💰 Adding Expenses
+###  Adding Expenses
 - Choose option 1 from main menu
 - Enter amount (supports $25.50, 25.5, or 25,50 formats)
 - Select category from predefined list or create custom
 - Enter date (YYYY-MM-DD, MM/DD/YYYY, or leave blank for today)
 - Add optional description
 
-### 📊 Viewing Summaries
+###  Viewing Summaries
 
 **Category Summary (Option 2):**
 - Shows spending per category with percentages
@@ -99,7 +99,7 @@ python expense_tracker.py
 - Recent daily activity
 - Expense frequency analysis
 
-### 🔧 Data Management
+###  Data Management
 
 **Export to CSV (Option 5):**
 - Exports all expenses with timestamp
@@ -116,7 +116,7 @@ python expense_tracker.py
 - Requires matplotlib installation
 - Saves chart as PNG file
 
-## 📁 File Structure
+##  File Structure
 
 ```
 personal-expense-tracker/
@@ -131,7 +131,7 @@ personal-expense-tracker/
     └── expense_chart_YYYYMMDD_HHMMSS.png
 ```
 
-## 🗄️ Data Format
+##  Data Format
 
 Expenses are stored as JSON objects with the following structure:
 
@@ -152,7 +152,7 @@ Expenses are stored as JSON objects with the following structure:
 - **description**: Optional expense description (optional)
 - **timestamp**: Creation timestamp in ISO format (auto-generated)
 
-## ⚙️ Configuration
+##  Configuration
 
 ### Default Categories
 The application includes these predefined categories:
@@ -173,7 +173,7 @@ Users can create custom categories by typing a new name.
 - **Exports**: `expenses_export_YYYYMMDD_HHMMSS.csv`
 - **Charts**: `expense_chart_YYYYMMDD_HHMMSS.png`
 
-## 🔍 Testing
+##  Testing
 
 ### Manual Testing
 1. **Add Expense Test**: Try various amount and date formats
@@ -191,7 +191,7 @@ python expense_tracker.py
 # Test all menu options with existing data
 ```
 
-## 🛡️ Error Handling
+##  Error Handling
 
 The application handles various error scenarios:
 
@@ -201,7 +201,7 @@ The application handles various error scenarios:
 - **User interrupts**: Ctrl+C handling with graceful exit
 - **Missing dependencies**: Optional matplotlib with fallback message
 
-## 🔒 Security & Privacy
+##  Security & Privacy
 
 - **Local storage only**: No cloud or external server communication
 - **File permissions**: Recommends restrictive file access (600)
@@ -209,7 +209,7 @@ The application handles various error scenarios:
 - **Backup system**: Automatic backups prevent data loss
 - **No personal data**: Only expense information is stored
 
-## 📈 Performance
+##  Performance
 
 The application is designed to handle:
 - **1,000+ expenses** smoothly (as per PRD requirements)
@@ -217,7 +217,7 @@ The application is designed to handle:
 - **Quick summaries** using optimized data structures
 - **Minimal memory usage** with efficient algorithms
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -238,7 +238,7 @@ The application is designed to handle:
 - Ensure terminal supports Unicode/emoji characters
 - Try running in different terminal application
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 Potential improvements for future versions:
 - 📱 Web-based interface
@@ -248,9 +248,7 @@ Potential improvements for future versions:
 - 💳 Bank statement import
 - 📱 Mobile application
 
-## 📄 License
 
-This project is created for educational purposes. Feel free to use, modify, and distribute as needed.
 
 ## 🙏 Acknowledgments
 
